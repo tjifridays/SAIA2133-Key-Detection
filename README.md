@@ -1,5 +1,11 @@
 # SAIA2133 Group Assignment: Key Detection and Segmentation (Case Study 11)
 
+## Group members
+- BERNICE TAN JIAWEN
+- LO XIN LING
+- NG JING XUAN
+- TAN YUEN JIN
+
 ## Files
 - SAIA2133_Report_CaseStudy11_Revised.docx — assignment report.
 - SAIA2133_Group_Assignment.ipynb — Tasks 1–5, with saved outputs.
